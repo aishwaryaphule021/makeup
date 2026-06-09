@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUMINA BEAUTY is a premium modern makeup and beauty ecommerce experience with luxury cosmetics, shade finding, rewards, and personalized recommendations." />
+  <meta name="theme-color" content="#f7dce5" />
+  <title>LUMINA BEAUTY | Luxury Makeup & Beauty</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <div class="promo" role="banner">
+    <span>Radiance Week: 20% off glow essentials with code <strong>LUMINA20</strong></span>
+    <button class="promo__close" aria-label="Close promotion" data-close-promo><i data-lucide="x"></i></button>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <button class="icon-button mobile-menu-button" data-open-menu aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <a class="brand" href="#home" aria-label="Lumina Beauty home">
+        <span class="brand__mark">L</span>
+        <span>LUMINA BEAUTY</span>
+      </a>
+      <div class="nav__links" data-nav-links>
+        <a href="#home">Home</a>
+        <a href="#shop" class="mega-trigger">Shop</a>
+        <a href="#product">Product</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="icon-button" data-theme-toggle aria-label="Toggle dark mode"><i data-lucide="moon"></i></button>
+        <button class="icon-button" data-route="account" aria-label="Account"><i data-lucide="user"></i></button>
+        <button class="icon-button cart-button" data-route="cart" aria-label="Cart">
+          <i data-lucide="shopping-bag"></i>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </nav>
+    <div class="mega-menu" data-mega-menu>
+      <div>
+        <p class="eyebrow">Shop by ritual</p>
+        <a href="#shop" data-filter-category="Face Makeup">Face Makeup</a>
+        <a href="#shop" data-filter-category="Eye Makeup">Eye Makeup</a>
+        <a href="#shop" data-filter-category="Lip Products">Lip Products</a>
+      </div>
+      <div>
+        <p class="eyebrow">Skin-first beauty</p>
+        <a href="#shop" data-filter-category="Skincare">Skincare</a>
+        <a href="#shop" data-filter-category="Beauty Accessories">Beauty Accessories</a>
+        <a href="#shop" data-filter-category="Fragrances">Fragrances</a>
+      </div>
+      <div class="mega-card">
+        <span>New</span>
+        <strong>Velvet Bloom Collection</strong>
+        <button class="btn btn--small" data-route="shop">Explore</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <button class="icon-button drawer-close" data-close-menu aria-label="Close menu"><i data-lucide="x"></i></button>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#product">Product Details</a>
+    <a href="#cart">Cart</a>
+    <a href="#checkout">Checkout</a>
+    <a href="#account">Account</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <main id="app" class="page-shell" tabindex="-1"></main>
+
+  <div class="fab-stack" aria-label="Beauty tools">
+    <button class="fab" data-open-assistant aria-label="Open AI beauty assistant"><i data-lucide="sparkles"></i></button>
+    <button class="fab" data-open-shade aria-label="Open shade finder"><i data-lucide="palette"></i></button>
+  </div>
+
+  <section class="assistant-panel" data-assistant aria-hidden="true">
+    <header>
+      <div>
+        <p class="eyebrow">AI Beauty Assistant</p>
+        <h2>Ask Lumina</h2>
+      </div>
+      <button class="icon-button" data-close-assistant aria-label="Close assistant"><i data-lucide="x"></i></button>
+    </header>
+    <div class="assistant-messages" data-assistant-messages>
+      <p class="bot">Tell me your finish, undertone, or event and I’ll build a beauty ritual.</p>
+    </div>
+    <form class="assistant-form" data-assistant-form>
+      <input type="text" placeholder="Try: soft glam for medium skin" aria-label="Ask the beauty assistant" />
+      <button class="icon-button" aria-label="Send"><i data-lucide="send"></i></button>
+    </form>
+  </section>
+
+  <section class="modal" data-modal aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__card" data-modal-card></div>
+  </section>
+
+  <template id="footer-template">
+    <footer class="footer">
+      <div class="footer__brand">
+        <a class="brand" href="#home"><span class="brand__mark">L</span><span>LUMINA BEAUTY</span></a>
+        <p>Skin-first color, luminous rituals, and modern glamour crafted for every shade of confidence.</p>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <a href="#shop">Best Sellers</a>
+        <a href="#shop">New Arrivals</a>
+        <a href="#shop">Gift Sets</a>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <a href="#contact">Contact</a>
+        <a href="#account">Rewards</a>
+        <a href="#checkout">Secure Checkout</a>
+      </div>
+      <div>
+        <h3>Join the glow list</h3>
+        <form class="newsletter-form" data-newsletter>
+          <input type="email" placeholder="Email address" aria-label="Email address" required />
+          <button class="btn btn--dark" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </footer>
+  </template>
+</body>
+</html>
